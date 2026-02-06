@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "sans-serif";
+}
+
+body {
+  background: #fff;
+}
+
+h1 {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 3rem;
+  font-weight: bold;
+  font-family: "Klavika", sans-serif;
+  color: #086fff;
+}
+
+.container {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow:
+    0 2px 4px #0000001a,
+    0 8px 16px #0000001a;
+  margin: 50px auto;
+  padding: 20px 0 28px;
+  min-height: 50vh;
+  width: 396px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-group {
+  position: relative;
+  width: 80%;
+  margin: 15px 0;
+}
+
+.input-group i {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #000;
+  font-size: 16px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 10px 12px 35px;
+  border: none;
+  border-bottom: 1px solid #757575;
+  background: transparent;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-group input::placeholder {
+  color: #757575;
+  transition: 0.3s ease;
+}
+
+.input-group input:focus::placeholder,
+.input-group input:not(:placeholder-shown)::placeholder {
+  transform: translateY(-18px);
+  font-size: 12px;
+  opacity: 0.8;
+  color: #000;
+}
+
+.input-group input:focus {
+  background-color: transparent;
+  outline: none;
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px white inset;
+  -webkit-text-fill-color: #000;
+}
+
+/* buttons */
+.login,
+.new-account {
+  display: block;
+  margin: 20px auto;
+  width: 80%;
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  color: #fff;
+  line-height: 30px;
+  text-align: center;
+}
+
+.login {
+  background-color: #086fff;
+}
+
+.new-account {
+  background-color: #42b72a;
+  position: relative;
+  top: -20px;
+}
+
+.new-account a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.forgot {
+  margin-top: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.forgot p {
+  color: #086fff;
+  font-size: 15px;
+  margin: 0;
+}
+
+.forgot:hover {
+  text-decoration: 1px solid underline;
+  color: #086fff;
+}
+
+.border-bottom {
+  width: 80%;
+  border-bottom: 1px solid #dadde1;
+  margin: 30px auto;
+  margin-top: 20px;
+}
